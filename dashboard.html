@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .container {
+            display: flex;
+            flex: 1;
+        }
+        aside {
+            width: 250px;
+            background: #333;
+            color: white;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+        }
+        aside ul {
+            list-style: none;
+            padding: 0;
+        }
+        aside li {
+            margin: 15px 0;
+        }
+        aside a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        aside a:hover {
+            background: #555;
+        }
+        main {
+            flex: 1;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #4CAF50;
+        }
+        .stats {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .stat {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            flex: 1;
+            min-width: 150px;
+        }
+        .stat h4 {
+            margin: 0;
+            color: #333;
+        }
+        .stat p {
+            margin: 5px 0 0;
+            color: #666;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            aside {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+    <div class="container">
+        <aside>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Data Pengguna</a></li>
+                <li><a href="#">Laporan</a></li>
+                <li><a href="#">Pengaturan</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </aside>
+        <main>
+            <div class="card">
+                <h3>Selamat Datang di Dashboard</h3>
+                <p>Ini adalah halaman utama dashboard Anda. Gunakan sidebar untuk navigasi.</p>
+            </div>
+            <div class="card">
+                <h3>Statistik</h3>
+                <div class="stats">
+                    <div class="stat">
+                        <h4>100</h4>
+                        <p>Pengguna Aktif</p>
+                    </div>
+                    <div class="stat">
+                        <h4>50</h4>
+                        <p>Transaksi Hari Ini</p>
+                    </div>
+                    <div class="stat">
+                        <h4>20</h4>
+                        <p>Laporan Baru</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
